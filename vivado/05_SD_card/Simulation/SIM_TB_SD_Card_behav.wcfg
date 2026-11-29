@@ -1,0 +1,560 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="SIM_TB_SD_Card_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="SIM_TB_SD_Card" />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="13,972.900000 us"></ZoomStartTime>
+      <ZoomEndTime time="16,895.900001 us"></ZoomEndTime>
+      <Cursor1Time time="15,988.900000 us"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="343"></NameColumnWidth>
+      <ValueColumnWidth column_width="110"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="7" />
+   <wave_markers>
+      <marker time="15690000000" label="" />
+   </wave_markers>
+   <wvobject fp_name="group55" type="group">
+      <obj_property name="label">CMD</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_cmd_m0/sys_clk" type="logic">
+         <obj_property name="ElementShortName">sys_clk</obj_property>
+         <obj_property name="ObjectShortName">sys_clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_cmd_m0/rst" type="logic">
+         <obj_property name="ElementShortName">rst</obj_property>
+         <obj_property name="ObjectShortName">rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_cmd_m0/spi_clk_div" type="array">
+         <obj_property name="ElementShortName">spi_clk_div[15:0]</obj_property>
+         <obj_property name="ObjectShortName">spi_clk_div[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_cmd_m0/cmd_req" type="logic">
+         <obj_property name="ElementShortName">cmd_req</obj_property>
+         <obj_property name="ObjectShortName">cmd_req</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_cmd_m0/cmd_req_ack" type="logic">
+         <obj_property name="ElementShortName">cmd_req_ack</obj_property>
+         <obj_property name="ObjectShortName">cmd_req_ack</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_cmd_m0/cmd_req_error" type="logic">
+         <obj_property name="ElementShortName">cmd_req_error</obj_property>
+         <obj_property name="ObjectShortName">cmd_req_error</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_cmd_m0/cmd" type="array">
+         <obj_property name="ElementShortName">cmd[47:0]</obj_property>
+         <obj_property name="ObjectShortName">cmd[47:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_cmd_m0/cmd_r1" type="array">
+         <obj_property name="ElementShortName">cmd_r1[7:0]</obj_property>
+         <obj_property name="ObjectShortName">cmd_r1[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_cmd_m0/cmd_data_len" type="array">
+         <obj_property name="ElementShortName">cmd_data_len[15:0]</obj_property>
+         <obj_property name="ObjectShortName">cmd_data_len[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_cmd_m0/block_read_req" type="logic">
+         <obj_property name="ElementShortName">block_read_req</obj_property>
+         <obj_property name="ObjectShortName">block_read_req</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_cmd_m0/block_read_valid" type="logic">
+         <obj_property name="ElementShortName">block_read_valid</obj_property>
+         <obj_property name="ObjectShortName">block_read_valid</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_cmd_m0/block_read_data" type="array">
+         <obj_property name="ElementShortName">block_read_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">block_read_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_cmd_m0/block_read_req_ack" type="logic">
+         <obj_property name="ElementShortName">block_read_req_ack</obj_property>
+         <obj_property name="ObjectShortName">block_read_req_ack</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_cmd_m0/block_write_req" type="logic">
+         <obj_property name="ElementShortName">block_write_req</obj_property>
+         <obj_property name="ObjectShortName">block_write_req</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_cmd_m0/block_write_data" type="array">
+         <obj_property name="ElementShortName">block_write_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">block_write_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_cmd_m0/block_write_data_rd" type="logic">
+         <obj_property name="ElementShortName">block_write_data_rd</obj_property>
+         <obj_property name="ObjectShortName">block_write_data_rd</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_cmd_m0/block_write_req_ack" type="logic">
+         <obj_property name="ElementShortName">block_write_req_ack</obj_property>
+         <obj_property name="ObjectShortName">block_write_req_ack</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_cmd_m0/nCS_ctrl" type="logic">
+         <obj_property name="ElementShortName">nCS_ctrl</obj_property>
+         <obj_property name="ObjectShortName">nCS_ctrl</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_cmd_m0/clk_div" type="array">
+         <obj_property name="ElementShortName">clk_div[15:0]</obj_property>
+         <obj_property name="ObjectShortName">clk_div[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_cmd_m0/spi_wr_req" type="logic">
+         <obj_property name="ElementShortName">spi_wr_req</obj_property>
+         <obj_property name="ObjectShortName">spi_wr_req</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_cmd_m0/spi_wr_ack" type="logic">
+         <obj_property name="ElementShortName">spi_wr_ack</obj_property>
+         <obj_property name="ObjectShortName">spi_wr_ack</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_cmd_m0/spi_data_in" type="array">
+         <obj_property name="ElementShortName">spi_data_in[7:0]</obj_property>
+         <obj_property name="ObjectShortName">spi_data_in[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_cmd_m0/spi_data_out" type="array">
+         <obj_property name="ElementShortName">spi_data_out[7:0]</obj_property>
+         <obj_property name="ObjectShortName">spi_data_out[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_cmd_m0/state" type="array">
+         <obj_property name="ElementShortName">state[4:0]</obj_property>
+         <obj_property name="ObjectShortName">state[4:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_cmd_m0/CS_reg" type="logic">
+         <obj_property name="ElementShortName">CS_reg</obj_property>
+         <obj_property name="ObjectShortName">CS_reg</obj_property>
+         <obj_property name="CustomSignalColor">#FF00FF</obj_property>
+         <obj_property name="UseCustomSignalColor">true</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_cmd_m0/byte_cnt" type="array">
+         <obj_property name="ElementShortName">byte_cnt[15:0]</obj_property>
+         <obj_property name="ObjectShortName">byte_cnt[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_cmd_m0/send_data" type="array">
+         <obj_property name="ElementShortName">send_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">send_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_cmd_m0/data_recv" type="array">
+         <obj_property name="ElementShortName">data_recv[7:0]</obj_property>
+         <obj_property name="ObjectShortName">data_recv[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_cmd_m0/wr_data_cnt" type="array">
+         <obj_property name="ElementShortName">wr_data_cnt[9:0]</obj_property>
+         <obj_property name="ObjectShortName">wr_data_cnt[9:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group84" type="group">
+      <obj_property name="label">SPI</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/spi_master_m0/sys_clk" type="logic">
+         <obj_property name="ElementShortName">sys_clk</obj_property>
+         <obj_property name="ObjectShortName">sys_clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/spi_master_m0/rst" type="logic">
+         <obj_property name="ElementShortName">rst</obj_property>
+         <obj_property name="ObjectShortName">rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/spi_master_m0/nCS" type="logic">
+         <obj_property name="ElementShortName">nCS</obj_property>
+         <obj_property name="ObjectShortName">nCS</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/spi_master_m0/DCLK" type="logic">
+         <obj_property name="ElementShortName">DCLK</obj_property>
+         <obj_property name="ObjectShortName">DCLK</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/spi_master_m0/MOSI" type="logic">
+         <obj_property name="ElementShortName">MOSI</obj_property>
+         <obj_property name="ObjectShortName">MOSI</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/spi_master_m0/MISO" type="logic">
+         <obj_property name="ElementShortName">MISO</obj_property>
+         <obj_property name="ObjectShortName">MISO</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/spi_master_m0/CPOL" type="logic">
+         <obj_property name="ElementShortName">CPOL</obj_property>
+         <obj_property name="ObjectShortName">CPOL</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/spi_master_m0/CPHA" type="logic">
+         <obj_property name="ElementShortName">CPHA</obj_property>
+         <obj_property name="ObjectShortName">CPHA</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/spi_master_m0/nCS_ctrl" type="logic">
+         <obj_property name="ElementShortName">nCS_ctrl</obj_property>
+         <obj_property name="ObjectShortName">nCS_ctrl</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/spi_master_m0/clk_div" type="array">
+         <obj_property name="ElementShortName">clk_div[15:0]</obj_property>
+         <obj_property name="ObjectShortName">clk_div[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/spi_master_m0/wr_req" type="logic">
+         <obj_property name="ElementShortName">wr_req</obj_property>
+         <obj_property name="ObjectShortName">wr_req</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/spi_master_m0/wr_ack" type="logic">
+         <obj_property name="ElementShortName">wr_ack</obj_property>
+         <obj_property name="ObjectShortName">wr_ack</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/spi_master_m0/data_in" type="array">
+         <obj_property name="ElementShortName">data_in[7:0]</obj_property>
+         <obj_property name="ObjectShortName">data_in[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/spi_master_m0/data_out" type="array">
+         <obj_property name="ElementShortName">data_out[7:0]</obj_property>
+         <obj_property name="ObjectShortName">data_out[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/spi_master_m0/DCLK_reg" type="logic">
+         <obj_property name="ElementShortName">DCLK_reg</obj_property>
+         <obj_property name="ObjectShortName">DCLK_reg</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/spi_master_m0/MOSI_shift" type="array">
+         <obj_property name="ElementShortName">MOSI_shift[7:0]</obj_property>
+         <obj_property name="ObjectShortName">MOSI_shift[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/spi_master_m0/MISO_shift" type="array">
+         <obj_property name="ElementShortName">MISO_shift[7:0]</obj_property>
+         <obj_property name="ObjectShortName">MISO_shift[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/spi_master_m0/state" type="array">
+         <obj_property name="ElementShortName">state[2:0]</obj_property>
+         <obj_property name="ObjectShortName">state[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/spi_master_m0/next_state" type="array">
+         <obj_property name="ElementShortName">next_state[2:0]</obj_property>
+         <obj_property name="ObjectShortName">next_state[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/spi_master_m0/clk_cnt" type="array">
+         <obj_property name="ElementShortName">clk_cnt[15:0]</obj_property>
+         <obj_property name="ObjectShortName">clk_cnt[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/spi_master_m0/clk_edge_cnt" type="array">
+         <obj_property name="ElementShortName">clk_edge_cnt[4:0]</obj_property>
+         <obj_property name="ObjectShortName">clk_edge_cnt[4:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/spi_master_m0/spi_rec_data" type="array">
+         <obj_property name="ElementShortName">spi_rec_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">spi_rec_data[7:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group133" type="group">
+      <obj_property name="label">wr_rd</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_sec_read_write_m0/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_sec_read_write_m0/rst" type="logic">
+         <obj_property name="ElementShortName">rst</obj_property>
+         <obj_property name="ObjectShortName">rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_sec_read_write_m0/state" type="array">
+         <obj_property name="ElementShortName">state[4:0]</obj_property>
+         <obj_property name="ObjectShortName">state[4:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_sec_read_write_m0/sd_init_done" type="logic">
+         <obj_property name="ElementShortName">sd_init_done</obj_property>
+         <obj_property name="ObjectShortName">sd_init_done</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_sec_read_write_m0/sd_sec_read" type="logic">
+         <obj_property name="ElementShortName">sd_sec_read</obj_property>
+         <obj_property name="ObjectShortName">sd_sec_read</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_sec_read_write_m0/sd_sec_read_addr" type="array">
+         <obj_property name="ElementShortName">sd_sec_read_addr[31:0]</obj_property>
+         <obj_property name="ObjectShortName">sd_sec_read_addr[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_sec_read_write_m0/sd_sec_read_data" type="array">
+         <obj_property name="ElementShortName">sd_sec_read_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">sd_sec_read_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_sec_read_write_m0/sd_sec_read_data_valid" type="logic">
+         <obj_property name="ElementShortName">sd_sec_read_data_valid</obj_property>
+         <obj_property name="ObjectShortName">sd_sec_read_data_valid</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_sec_read_write_m0/sd_sec_read_end" type="logic">
+         <obj_property name="ElementShortName">sd_sec_read_end</obj_property>
+         <obj_property name="ObjectShortName">sd_sec_read_end</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_sec_read_write_m0/sd_sec_write" type="logic">
+         <obj_property name="ElementShortName">sd_sec_write</obj_property>
+         <obj_property name="ObjectShortName">sd_sec_write</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_sec_read_write_m0/sd_sec_write_addr" type="array">
+         <obj_property name="ElementShortName">sd_sec_write_addr[31:0]</obj_property>
+         <obj_property name="ObjectShortName">sd_sec_write_addr[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_sec_read_write_m0/sd_sec_write_data" type="array">
+         <obj_property name="ElementShortName">sd_sec_write_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">sd_sec_write_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_sec_read_write_m0/sd_sec_write_data_req" type="logic">
+         <obj_property name="ElementShortName">sd_sec_write_data_req</obj_property>
+         <obj_property name="ObjectShortName">sd_sec_write_data_req</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_sec_read_write_m0/sd_sec_write_end" type="logic">
+         <obj_property name="ElementShortName">sd_sec_write_end</obj_property>
+         <obj_property name="ObjectShortName">sd_sec_write_end</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_sec_read_write_m0/spi_clk_div" type="array">
+         <obj_property name="ElementShortName">spi_clk_div[15:0]</obj_property>
+         <obj_property name="ObjectShortName">spi_clk_div[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_sec_read_write_m0/cmd_req" type="logic">
+         <obj_property name="ElementShortName">cmd_req</obj_property>
+         <obj_property name="ObjectShortName">cmd_req</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_sec_read_write_m0/cmd" type="array">
+         <obj_property name="ElementShortName">cmd[47:0]</obj_property>
+         <obj_property name="ObjectShortName">cmd[47:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_sec_read_write_m0/cmd_r1" type="array">
+         <obj_property name="ElementShortName">cmd_r1[7:0]</obj_property>
+         <obj_property name="ObjectShortName">cmd_r1[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_sec_read_write_m0/cmd_data_len" type="array">
+         <obj_property name="ElementShortName">cmd_data_len[15:0]</obj_property>
+         <obj_property name="ObjectShortName">cmd_data_len[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_sec_read_write_m0/block_read_req" type="logic">
+         <obj_property name="ElementShortName">block_read_req</obj_property>
+         <obj_property name="ObjectShortName">block_read_req</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_sec_read_write_m0/block_read_valid" type="logic">
+         <obj_property name="ElementShortName">block_read_valid</obj_property>
+         <obj_property name="ObjectShortName">block_read_valid</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_sec_read_write_m0/block_read_data" type="array">
+         <obj_property name="ElementShortName">block_read_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">block_read_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_sec_read_write_m0/block_read_req_ack" type="logic">
+         <obj_property name="ElementShortName">block_read_req_ack</obj_property>
+         <obj_property name="ObjectShortName">block_read_req_ack</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_sec_read_write_m0/block_write_req" type="logic">
+         <obj_property name="ElementShortName">block_write_req</obj_property>
+         <obj_property name="ObjectShortName">block_write_req</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_sec_read_write_m0/block_write_data" type="array">
+         <obj_property name="ElementShortName">block_write_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">block_write_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_sec_read_write_m0/block_write_data_rd" type="logic">
+         <obj_property name="ElementShortName">block_write_data_rd</obj_property>
+         <obj_property name="ObjectShortName">block_write_data_rd</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_sec_read_write_m0/block_write_req_ack" type="logic">
+         <obj_property name="ElementShortName">block_write_req_ack</obj_property>
+         <obj_property name="ObjectShortName">block_write_req_ack</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_sec_read_write_m0/read_data" type="array">
+         <obj_property name="ElementShortName">read_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">read_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_sec_read_write_m0/timer" type="array">
+         <obj_property name="ElementShortName">timer[31:0]</obj_property>
+         <obj_property name="ObjectShortName">timer[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_sec_read_write_m0/sec_addr" type="array">
+         <obj_property name="ElementShortName">sec_addr[31:0]</obj_property>
+         <obj_property name="ObjectShortName">sec_addr[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_sec_read_write_m0/cmd_req_ack" type="logic">
+      <obj_property name="ElementShortName">cmd_req_ack</obj_property>
+      <obj_property name="ObjectShortName">cmd_req_ack</obj_property>
+      <obj_property name="CustomSignalColor">#FF00FF</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_card_top_m0/sd_card_sec_read_write_m0/cmd_req_error" type="logic">
+      <obj_property name="ElementShortName">cmd_req_error</obj_property>
+      <obj_property name="ObjectShortName">cmd_req_error</obj_property>
+      <obj_property name="CustomSignalColor">#FF00FF</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="group165" type="group">
+      <obj_property name="label">Top</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/i_sys_clk_p" type="logic">
+         <obj_property name="ElementShortName">i_sys_clk_p</obj_property>
+         <obj_property name="ObjectShortName">i_sys_clk_p</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/i_sys_clk_n" type="logic">
+         <obj_property name="ElementShortName">i_sys_clk_n</obj_property>
+         <obj_property name="ObjectShortName">i_sys_clk_n</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/rst_n" type="logic">
+         <obj_property name="ElementShortName">rst_n</obj_property>
+         <obj_property name="ObjectShortName">rst_n</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/key" type="logic">
+         <obj_property name="ElementShortName">key</obj_property>
+         <obj_property name="ObjectShortName">key</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_ncs" type="logic">
+         <obj_property name="ElementShortName">sd_ncs</obj_property>
+         <obj_property name="ObjectShortName">sd_ncs</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_dclk" type="logic">
+         <obj_property name="ElementShortName">sd_dclk</obj_property>
+         <obj_property name="ObjectShortName">sd_dclk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_mosi" type="logic">
+         <obj_property name="ElementShortName">sd_mosi</obj_property>
+         <obj_property name="ObjectShortName">sd_mosi</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_miso" type="logic">
+         <obj_property name="ElementShortName">sd_miso</obj_property>
+         <obj_property name="ObjectShortName">sd_miso</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/led" type="array">
+         <obj_property name="ElementShortName">led[3:0]</obj_property>
+         <obj_property name="ObjectShortName">led[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sys_clk" type="logic">
+         <obj_property name="ElementShortName">sys_clk</obj_property>
+         <obj_property name="ObjectShortName">sys_clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/state" type="array">
+         <obj_property name="ElementShortName">state[3:0]</obj_property>
+         <obj_property name="ObjectShortName">state[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_init_done" type="logic">
+         <obj_property name="ElementShortName">sd_init_done</obj_property>
+         <obj_property name="ObjectShortName">sd_init_done</obj_property>
+         <obj_property name="CustomSignalColor">#FF00FF</obj_property>
+         <obj_property name="UseCustomSignalColor">true</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_sec_read" type="logic">
+         <obj_property name="ElementShortName">sd_sec_read</obj_property>
+         <obj_property name="ObjectShortName">sd_sec_read</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_sec_read_addr" type="array">
+         <obj_property name="ElementShortName">sd_sec_read_addr[31:0]</obj_property>
+         <obj_property name="ObjectShortName">sd_sec_read_addr[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_sec_read_data" type="array">
+         <obj_property name="ElementShortName">sd_sec_read_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">sd_sec_read_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_sec_read_data_valid" type="logic">
+         <obj_property name="ElementShortName">sd_sec_read_data_valid</obj_property>
+         <obj_property name="ObjectShortName">sd_sec_read_data_valid</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_sec_read_end" type="logic">
+         <obj_property name="ElementShortName">sd_sec_read_end</obj_property>
+         <obj_property name="ObjectShortName">sd_sec_read_end</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_sec_write" type="logic">
+         <obj_property name="ElementShortName">sd_sec_write</obj_property>
+         <obj_property name="ObjectShortName">sd_sec_write</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_sec_write_addr" type="array">
+         <obj_property name="ElementShortName">sd_sec_write_addr[31:0]</obj_property>
+         <obj_property name="ObjectShortName">sd_sec_write_addr[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_sec_write_data" type="array">
+         <obj_property name="ElementShortName">sd_sec_write_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">sd_sec_write_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_sec_write_data_req" type="logic">
+         <obj_property name="ElementShortName">sd_sec_write_data_req</obj_property>
+         <obj_property name="ObjectShortName">sd_sec_write_data_req</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/sd_sec_write_end" type="logic">
+         <obj_property name="ElementShortName">sd_sec_write_end</obj_property>
+         <obj_property name="ObjectShortName">sd_sec_write_end</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/wr_cnt" type="array">
+         <obj_property name="ElementShortName">wr_cnt[9:0]</obj_property>
+         <obj_property name="ObjectShortName">wr_cnt[9:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/rd_cnt" type="array">
+         <obj_property name="ElementShortName">rd_cnt[9:0]</obj_property>
+         <obj_property name="ObjectShortName">rd_cnt[9:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/button_negedge" type="logic">
+         <obj_property name="ElementShortName">button_negedge</obj_property>
+         <obj_property name="ObjectShortName">button_negedge</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/read_data" type="array">
+         <obj_property name="ElementShortName">read_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">read_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_card_test_u0/locked" type="logic">
+         <obj_property name="ElementShortName">locked</obj_property>
+         <obj_property name="ObjectShortName">locked</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group177" type="group">
+      <obj_property name="label">Model</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_spi_slave_u0/i_clk" type="logic">
+         <obj_property name="ElementShortName">i_clk</obj_property>
+         <obj_property name="ObjectShortName">i_clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_spi_slave_u0/i_rst_n" type="logic">
+         <obj_property name="ElementShortName">i_rst_n</obj_property>
+         <obj_property name="ObjectShortName">i_rst_n</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_spi_slave_u0/i_sclk" type="logic">
+         <obj_property name="ElementShortName">i_sclk</obj_property>
+         <obj_property name="ObjectShortName">i_sclk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_spi_slave_u0/i_cs_n" type="logic">
+         <obj_property name="ElementShortName">i_cs_n</obj_property>
+         <obj_property name="ObjectShortName">i_cs_n</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_spi_slave_u0/i_mosi" type="logic">
+         <obj_property name="ElementShortName">i_mosi</obj_property>
+         <obj_property name="ObjectShortName">i_mosi</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_spi_slave_u0/o_miso" type="logic">
+         <obj_property name="ElementShortName">o_miso</obj_property>
+         <obj_property name="ObjectShortName">o_miso</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_spi_slave_u0/spi_clk_pos" type="logic">
+         <obj_property name="ElementShortName">spi_clk_pos</obj_property>
+         <obj_property name="ObjectShortName">spi_clk_pos</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_spi_slave_u0/spi_clk_neg" type="logic">
+         <obj_property name="ElementShortName">spi_clk_neg</obj_property>
+         <obj_property name="ObjectShortName">spi_clk_neg</obj_property>
+         <obj_property name="CustomSignalColor">#FF00FF</obj_property>
+         <obj_property name="UseCustomSignalColor">true</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_spi_slave_u0/mosi_1d" type="logic">
+         <obj_property name="ElementShortName">mosi_1d</obj_property>
+         <obj_property name="ObjectShortName">mosi_1d</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_spi_slave_u0/spi_clk_pos_cnt" type="array">
+         <obj_property name="ElementShortName">spi_clk_pos_cnt[15:0]</obj_property>
+         <obj_property name="ObjectShortName">spi_clk_pos_cnt[15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_spi_slave_u0/spi_clk_neg_cnt" type="array">
+         <obj_property name="ElementShortName">spi_clk_neg_cnt[15:0]</obj_property>
+         <obj_property name="ObjectShortName">spi_clk_neg_cnt[15:0]</obj_property>
+         <obj_property name="CustomSignalColor">#FF00FF</obj_property>
+         <obj_property name="UseCustomSignalColor">true</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_spi_slave_u0/data_temp" type="array">
+         <obj_property name="ElementShortName">data_temp[47:0]</obj_property>
+         <obj_property name="ObjectShortName">data_temp[47:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_spi_slave_u0/data_reply" type="array">
+         <obj_property name="ElementShortName">data_reply[39:0]</obj_property>
+         <obj_property name="ObjectShortName">data_reply[39:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/SIM_TB_SD_Card/sd_spi_slave_u0/data_rec" type="array">
+         <obj_property name="ElementShortName">data_rec[47:0]</obj_property>
+         <obj_property name="ObjectShortName">data_rec[47:0]</obj_property>
+      </wvobject>
+   </wvobject>
+</wave_config>

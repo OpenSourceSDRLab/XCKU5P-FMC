@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="SIM_TB_KEY_LED_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="SIM_TB_KEY_LED" />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="2,237.001 ns"></ZoomEndTime>
+      <Cursor1Time time="870.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="187"></NameColumnWidth>
+      <ValueColumnWidth column_width="104"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="20" />
+   <wvobject fp_name="/SIM_TB_KEY_LED/key_led_top_u0/i_sys_clk_p" type="logic">
+      <obj_property name="ElementShortName">i_sys_clk_p</obj_property>
+      <obj_property name="ObjectShortName">i_sys_clk_p</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_TB_KEY_LED/key_led_top_u0/i_sys_clk_n" type="logic">
+      <obj_property name="ElementShortName">i_sys_clk_n</obj_property>
+      <obj_property name="ObjectShortName">i_sys_clk_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_TB_KEY_LED/key_led_top_u0/i_sys_rst" type="logic">
+      <obj_property name="ElementShortName">i_sys_rst</obj_property>
+      <obj_property name="ObjectShortName">i_sys_rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_TB_KEY_LED/key_led_top_u0/i_key" type="logic">
+      <obj_property name="ElementShortName">i_key</obj_property>
+      <obj_property name="ObjectShortName">i_key</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_TB_KEY_LED/key_led_top_u0/o_led" type="logic">
+      <obj_property name="ElementShortName">o_led</obj_property>
+      <obj_property name="ObjectShortName">o_led</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_TB_KEY_LED/key_led_top_u0/sys_clk" type="logic">
+      <obj_property name="ElementShortName">sys_clk</obj_property>
+      <obj_property name="ObjectShortName">sys_clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_TB_KEY_LED/key_led_top_u0/sys_rst" type="logic">
+      <obj_property name="ElementShortName">sys_rst</obj_property>
+      <obj_property name="ObjectShortName">sys_rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_TB_KEY_LED/key_led_top_u0/P_CNT_20MS" type="array">
+      <obj_property name="ElementShortName">P_CNT_20MS[21:0]</obj_property>
+      <obj_property name="ObjectShortName">P_CNT_20MS[21:0]</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider24">
+      <obj_property name="label">driver</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_TB_KEY_LED/key_led_top_u0/key_led_driver_u0/i_rst" type="logic">
+      <obj_property name="ElementShortName">i_rst</obj_property>
+      <obj_property name="ObjectShortName">i_rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_TB_KEY_LED/key_led_top_u0/key_led_driver_u0/i_clk" type="logic">
+      <obj_property name="ElementShortName">i_clk</obj_property>
+      <obj_property name="ObjectShortName">i_clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_TB_KEY_LED/key_led_top_u0/key_led_driver_u0/i_key" type="logic">
+      <obj_property name="ElementShortName">i_key</obj_property>
+      <obj_property name="ObjectShortName">i_key</obj_property>
+      <obj_property name="CustomSignalColor">#FF00FF</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_TB_KEY_LED/key_led_top_u0/key_led_driver_u0/o_led" type="logic">
+      <obj_property name="ElementShortName">o_led</obj_property>
+      <obj_property name="ObjectShortName">o_led</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_TB_KEY_LED/key_led_top_u0/key_led_driver_u0/key_pos" type="logic">
+      <obj_property name="ElementShortName">key_pos</obj_property>
+      <obj_property name="ObjectShortName">key_pos</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_TB_KEY_LED/key_led_top_u0/key_led_driver_u0/key_neg" type="logic">
+      <obj_property name="ElementShortName">key_neg</obj_property>
+      <obj_property name="ObjectShortName">key_neg</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_TB_KEY_LED/key_led_top_u0/key_led_driver_u0/filter_cnt" type="array">
+      <obj_property name="ElementShortName">filter_cnt[21:0]</obj_property>
+      <obj_property name="ObjectShortName">filter_cnt[21:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_TB_KEY_LED/key_led_top_u0/key_led_driver_u0/ri_key" type="array">
+      <obj_property name="ElementShortName">ri_key[2:0]</obj_property>
+      <obj_property name="ObjectShortName">ri_key[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_TB_KEY_LED/key_led_top_u0/key_led_driver_u0/filter_over_flag" type="logic">
+      <obj_property name="ElementShortName">filter_over_flag</obj_property>
+      <obj_property name="ObjectShortName">filter_over_flag</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_TB_KEY_LED/key_led_top_u0/key_led_driver_u0/ro_led" type="logic">
+      <obj_property name="ElementShortName">ro_led</obj_property>
+      <obj_property name="ObjectShortName">ro_led</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_TB_KEY_LED/key_led_top_u0/key_led_driver_u0/P_CNT_20MS" type="array">
+      <obj_property name="ElementShortName">P_CNT_20MS[21:0]</obj_property>
+      <obj_property name="ObjectShortName">P_CNT_20MS[21:0]</obj_property>
+   </wvobject>
+</wave_config>
